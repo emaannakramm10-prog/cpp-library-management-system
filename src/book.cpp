@@ -1,5 +1,4 @@
 #include <iostream>
-
 using namespace std;
 class book{
     private:
@@ -7,9 +6,12 @@ class book{
     int id;
     string author;
     public:
+    void display();
+    void get_data();
+    
 
-
-    void display(){
+};
+void book :: display(){
         cout<<"---------------------------------------------------------\n";
         cout<<"\tWelcome to Library Management System. \n";
         cout<<"\t      Designed by Emaan Akram \n";
@@ -24,10 +26,23 @@ class book{
         cout<<"3.Delete book\n";
         cout<<"4.Search book\n";
         cout<<"5.EXIT\n";
-
     }
-
-};
+    void book :: get_data(){
+        cout<<"Enter name of the book:\n";
+        cin>>name;
+        cout<<"Enter Author's name of the book:\n";
+        cin>>author;
+        cout<<"Enter name of the book:\n";
+        cin>>name;
+        cout<<"Enter new books' ID:\n";
+        cin>>id;        
+    }
 int main (){
-    book b1;
-    b1.display();}
+    //
+    do
+    {
+
+}
+          while (option!=5);}
+
+   
