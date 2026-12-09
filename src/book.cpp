@@ -16,7 +16,13 @@ class book{
     
 
 };
-void book :: display(){
+book :: book(){}
+book :: book(string name,string author ,string id){
+    this->name = name;
+    this->author = author;
+    this-> id = id;
+}
+void  book :: display(){
         cout<<"---------------------------------------------------------\n";
         cout<<"\tWelcome to Library Management System. \n";
         cout<<"\t      Designed by Emaan Akram \n";
@@ -46,7 +52,8 @@ int main (){
         int option;
         cout<<"Enter your option:\n";
         cin>>option;
-     
+
+     do{
     
     if(option==1){
         //
@@ -60,8 +67,8 @@ int main (){
     else if(option ==4){
 
     }    //
-    do
-    {
+    d
+    
 
 }
           while (option!=5);
