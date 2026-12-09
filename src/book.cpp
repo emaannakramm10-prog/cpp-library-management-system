@@ -10,6 +10,8 @@ class book{
     public:
     void display();
     void get_data();
+    book();
+    
     
 
 };
