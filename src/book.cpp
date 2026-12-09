@@ -11,6 +11,7 @@ class book{
     void display();
     void get_data();
     book();
+    book(string name,string author,string id);
     
     
 
