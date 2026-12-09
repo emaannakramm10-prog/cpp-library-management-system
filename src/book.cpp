@@ -5,7 +5,7 @@ using namespace std;
 class book{
     private:
     string name;
-    int id;
+    string id;
     string author;
     public:
     void display();
