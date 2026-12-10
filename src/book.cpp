@@ -56,10 +56,11 @@ void  book :: display(){
         //status:available/issued
     }
     void issue_data(vector <book>&  library){
-        
+        //also duplicate revention
     }
 int main (){
         vector <book> library;
+        book user1;
         int option;
         cout<<"Enter your option:\n";
         cin>>option;
@@ -82,6 +83,12 @@ int main (){
 
     }
     else if(option ==6){
+    cout<<"---------------------------------------------------------\n";
+
+cout<<"\tEXITING............\n";
+cout<<"\tThankyou for choosing us:>\n";
+
+        cout<<"---------------------------------------------------------\n";
 
     }
 
