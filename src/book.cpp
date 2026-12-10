@@ -7,9 +7,11 @@ class book{
     string name;
     string id;
     string author;
+    bool status();//staus of availabily and if issued
     public:
     void display();
     void get_data();
+    void display_data();
     book();
     book(string name,string author,string id);
     
@@ -47,6 +49,10 @@ void  book :: display(){
         cin>>name;
         cout<<"Enter new books' ID:\n";
         cin>>id;        
+    }
+    void book :: display_data(){
+        cout<<"Name: "<<name<<"\nAuthor: "<<author<<"\n ID: "<<id;
+        //status:available/issued
     }
 int main (){
         int option;
