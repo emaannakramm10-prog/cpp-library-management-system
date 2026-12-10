@@ -12,12 +12,12 @@ class book{
     void display();
     void get_data();
     void display_data();
+ 
     book();
     book(string name,string author,string id);
-    
-    
-
 };
+void load_data();
+void load_issue_data();
 book :: book(){}
 book :: book(string name,string author ,string id){
     this->name = name;
@@ -38,7 +38,8 @@ void  book :: display(){
         cout<<"2.Display all books\n";
         cout<<"3.Delete book\n";
         cout<<"4.Search book\n";
-        cout<<"5.EXIT\n";
+        cout<<"5.Issue\n";
+        cout<<"6.EXI\n";
     }
     void book :: get_data(){
         cout<<"Enter name of the book:\n";
@@ -54,7 +55,11 @@ void  book :: display(){
         cout<<"Name: "<<name<<"\nAuthor: "<<author<<"\n ID: "<<id;
         //status:available/issued
     }
+    void issue_data(vector <book>&  library){
+        
+    }
 int main (){
+        vector <book> library;
         int option;
         cout<<"Enter your option:\n";
         cin>>option;
@@ -73,11 +78,15 @@ int main (){
     else if(option ==4){
 
     }    //
-    d
-    
+    else if(option==5){
+
+    }
+    else if(option ==6){
+
+    }
 
 }
-          while (option!=5);
+          while (option!=6);
   }
 
    
