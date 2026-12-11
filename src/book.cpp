@@ -15,6 +15,9 @@ class book{
     string get_author(){ 
         return author;
     }
+    string get_id(){
+        return id;
+    }
     void display();
     void get_data();
     void display_data();
@@ -24,8 +27,18 @@ class book{
 };
 void load_data(vector <book> &library){
     ifstream input("library.txt",ios::in);
-    input>>get_n
-};
+    string name,id,author;
+    if(input.is_open()){
+        for(int i=0;i<library.size();i++){
+    if(!getline(input,name,'|') )
+    break;
+    if(!getline(input,author,'|'))
+    break;
+    if(!getline(input,id))
+    break;}}
+    else
+    cout<<"File not found. ";
+    }
 void load_issue_data();
 book :: book(){}
 book :: book(string name,string author ,string id){
