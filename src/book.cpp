@@ -68,8 +68,6 @@ void  book :: display(){
         cin>>name;
         cout<<"Enter Author's name of the book:\n";
         cin>>author;
-        cout<<"Enter name of the book:\n";
-        cin>>name;
         cout<<"Enter new books' ID:\n";
         cin>>id;        
     }
@@ -82,10 +80,13 @@ void  book :: display(){
     }
 int main (){
         vector <book> library;
+        load_data(library);
         book user1;
+        user1.display();
         int option;
         cout<<"Enter your option:\n";
         cin>>option;
+        cin.ignore();
 
      do{
     
@@ -93,7 +94,11 @@ int main (){
     cout<<"---------------------------------------------------------\n";
         cout<<"\tYOUR IN THE BOOK ADDING SSECTION\n";
     cout<<"---------------------------------------------------------\n";
-
+    book newbook;
+    newbook.get_data();
+    newbook.display_data();
+    library.push_back(newbook);
+   
     }
     else if(option==2){
 //
