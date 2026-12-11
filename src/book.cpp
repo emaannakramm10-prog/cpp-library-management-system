@@ -9,6 +9,7 @@ class book{
     string author;
     bool status();//staus of availabily and if issued
     public:
+    string get_name();
     void display();
     void get_data();
     void display_data();
@@ -16,7 +17,10 @@ class book{
     book();
     book(string name,string author,string id);
 };
-void load_data();
+void load_data(vector <book> &library){
+    ifstream input("library.txt",ios::in);
+    input>>get_n
+};
 void load_issue_data();
 book :: book(){}
 book :: book(string name,string author ,string id){
