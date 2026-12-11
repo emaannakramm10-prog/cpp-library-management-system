@@ -9,7 +9,12 @@ class book{
     string author;
     bool status();//staus of availabily and if issued
     public:
-    string get_name();
+    string get_name(){
+        return name;
+    }
+    string get_author(){ 
+        return author;
+    }
     void display();
     void get_data();
     void display_data();
